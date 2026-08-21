@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "title": "How to Join a Club",
+        "steps": [
+            "Find the club you are interested in.",
+            "Check the club's activities and eligibility.",
+            "Complete the club registration form.",
+            "Contact the club representative if additional information is required.",
+            "Wait for confirmation from the club."
+        ]
+    },
+    {
+        "id": 2,
+        "title": "How to Register for a Program",
+        "steps": [
+            "Find the program you want to join.",
+            "Check the eligibility requirements.",
+            "Check the registration deadline.",
+            "Complete the registration form.",
+            "Contact the program coordinator if you need assistance."
+        ]
+    }
+]

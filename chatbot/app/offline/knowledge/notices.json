@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "BIT Club Running Program Registration",
+        "body": "The BIT Club has opened registration for its student running program. Students from all programs can participate.",
+        "club_or_dept": "BIT Club",
+        "posted_at": "2026-08-20",
+        "pinned": true
+    },
+    {
+        "id": 2,
+        "title": "Coding Workshop",
+        "body": "The BIT Club will conduct a practical coding workshop in Computer Lab 2. Students interested in programming can register through the club.",
+        "club_or_dept": "BIT Club",
+        "posted_at": "2026-08-19",
+        "pinned": false
+    },
+    {
+        "id": 3,
+        "title": "Business Leadership Program",
+        "body": "The Business Club is organizing a leadership development program for interested students.",
+        "club_or_dept": "Business Club",
+        "posted_at": "2026-08-18",
+        "pinned": false
+    }
+]

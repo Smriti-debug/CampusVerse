@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "BIT Club",
+        "description": "A student club focused on information technology, programming, innovation and technology-related activities.",
+        "contact_person": "BIT Club President",
+        "meeting_info": "Every Friday at 3:00 PM",
+        "activities": [
+            "Running Program",
+            "Coding Workshop",
+            "Hackathon",
+            "Technology Seminar"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Business Club",
+        "description": "A student club focused on entrepreneurship, business and leadership activities.",
+        "contact_person": "Business Club President",
+        "meeting_info": "Every Wednesday at 2:00 PM",
+        "activities": [
+            "Entrepreneurship Workshop",
+            "Business Quiz",
+            "Leadership Program"
+        ]
+    }
+]

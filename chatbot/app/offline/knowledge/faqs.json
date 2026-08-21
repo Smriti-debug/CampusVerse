@@ -1,0 +1,20 @@
+[
+    {
+        "id": "faq_001",
+        "question": "What is the college library?",
+        "keywords": ["library", "books"],
+        "answer": "The college library provides academic resources, books, and study materials for students."
+    },
+    {
+        "id": "faq_002",
+        "question": "How can I join a club?",
+        "keywords": ["club", "join", "membership"],
+        "answer": "You can join a college club by checking the available clubs and following their registration or membership procedure."
+    },
+    {
+        "id": "faq_003",
+        "question": "What can the chatbot help me with?",
+        "keywords": ["chatbot", "help"],
+        "answer": "I can help you find information about college programs, clubs, notices, procedures, and student services."
+    }
+]

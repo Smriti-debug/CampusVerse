@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "name": "BIT Club Running Program",
+        "club": "BIT Club",
+        "description": "A student running program organized by the BIT Club.",
+        "location": "College Sports Ground",
+        "registration_method": "Register through the BIT Club registration form.",
+        "deadline": "Friday",
+        "contact_person": "BIT Club President",
+        "eligibility": "Open to students from all programs."
+    },
+    {
+        "id": 2,
+        "name": "Coding Workshop",
+        "club": "BIT Club",
+        "description": "A practical programming workshop for students interested in software development.",
+        "location": "Computer Lab 2",
+        "registration_method": "Register through the club registration form.",
+        "deadline": "Wednesday",
+        "contact_person": "BIT Club President",
+        "eligibility": "Open to all interested students."
+    }
+]
