@@ -4,6 +4,10 @@ from rest_framework.response import Response
 from .models import Item, Notice, Club
 from .serializers import ItemSerializer, NoticeSerializer, ClubSerializer
 from .matching import auto_categorize, find_matches
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from .chatbot import get_chatbot_reply
+
 
 
 class ItemViewSet(viewsets.ModelViewSet):
@@ -22,6 +26,14 @@ class ItemViewSet(viewsets.ModelViewSet):
         # Auto-categorize on creation
         instance.category = auto_categorize(instance.title, instance.description)
         instance.save()
+
+    @api_view(['POST'])
+    def chatbot_view(request):
+      user_message = request.data.get('message', '')
+      if not user_message:
+        return Response({'error': 'No message provided'}, status=400)
+      reply = get_chatbot_reply(user_message)
+      return Response({'reply': reply})    
 
     @action(detail=True, methods=['get'])
     def matches(self, request, pk=None):
